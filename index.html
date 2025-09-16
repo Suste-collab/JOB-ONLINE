@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOB Online - Compre suas fotos</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #2b0b3a, #5c1eb3);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        .container {
+            background: rgba(40, 0, 70, 0.8);
+            border: 2px solid #9c4eff;
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 0 50px #9c4eff, 0 0 100px #5c1eb3 inset;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #ff73fa;
+            text-shadow: 0 0 10px #ff73fa, 0 0 20px #9c4eff;
+        }
+
+        p.price {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #fff;
+            text-shadow: 0 0 10px #fff, 0 0 20px #9c4eff;
+        }
+
+        button {
+            background: linear-gradient(45deg, #9c4eff, #5c1eb3);
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #fff;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 20px #9c4eff, 0 0 40px #5c1eb3;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 40px #ff73fa, 0 0 80px #9c4eff;
+        }
+
+        .neon-line {
+            height: 4px;
+            width: 60%;
+            margin: 20px auto;
+            background: #ff73fa;
+            box-shadow: 0 0 20px #ff73fa, 0 0 40px #9c4eff;
+            border-radius: 2px;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>JOB Online</h1>
+        <div class="neon-line"></div>
+        <p>Compre agora suas fotos!</p>
+        <p class="price">R$10,00</p>
+        <button onclick="comprar()">Comprar Agora</button>
+        <footer>Pagamento seguro via PIX ou cartão</footer>
+    </div>
+
+    <script>
+        function comprar() {
+            alert("Obrigado pela compra! Você será redirecionado para o pagamento.");
+            // Aqui você pode adicionar integração com PIX ou outro sistema de pagamento
+        }
+    </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
